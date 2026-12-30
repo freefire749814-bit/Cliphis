@@ -64,7 +64,7 @@
       </div>
       <div id="status" class="status">
         <div class="spinner"></div>
-        <span id="statusText">Processing video... Render server may take 30-50s to wake up.</span>
+        <span id="statusText">Processing video... Render server may take 50s to wake up.</span>
       </div>
     </div>
 
@@ -75,8 +75,7 @@
   </div>
 
   <script>
-    // APNE RENDER BACKEND KA LIVE URL YAHAN PASTE KAREIN
-    const BACKEND_URL = "https://YOUR-RENDER-BACKEND.onrender.com";
+    const BACKEND_URL = "https://apexclips-backend.onrender.com";
 
     async function generateClips() {
       const url = document.getElementById("ytUrl").value.trim();
